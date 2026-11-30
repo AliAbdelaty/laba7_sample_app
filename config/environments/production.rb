@@ -11,6 +11,10 @@ Rails.application.configure do
   # Serve static files only if RAILS_SERVE_STATIC_FILES is set (Heroku sets it).
   config.public_file_server.enabled = ENV['RAILS_SERVE_STATIC_FILES'].present?
 
+  # Force all access to the app over SSL, use Strict-Transport-Security,
+  # and use secure cookies.  (Listing 7.34)
+  config.force_ssl = true
+
   # Do not fallback to assets pipeline if a precompiled asset is missed.
   config.assets.compile = false
 
